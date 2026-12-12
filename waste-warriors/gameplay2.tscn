@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dhk45m56o2hen"]
+
+[ext_resource type="Script" uid="uid://o2fkp1osnshr" path="res://gameplay_2.gd" id="1_bmrqp"]
+
+[node name="Gameplay2" type="Node2D" unique_id=600246254]
+script = ExtResource("1_bmrqp")

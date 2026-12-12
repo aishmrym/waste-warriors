@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cqu46p1ixg6uf"]
+
+[ext_resource type="Script" uid="uid://dy7d4cxb0j14y" path="res://how_to_play.gd" id="1_1ad62"]
+
+[node name="HowToPlay" type="Control" unique_id=2022156756]
+layout_mode = 3
+anchor_right = 1.667
+anchor_bottom = 1.667
+offset_top = 6.0
+offset_right = -0.3840332
+offset_bottom = 5.7839355
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1ad62")
